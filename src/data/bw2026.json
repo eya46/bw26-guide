@@ -1,0 +1,939 @@
+{
+  "meta": {
+    "event": "Bilibili World 2026",
+    "venue": "上海·国家会展中心(NECC)",
+    "venue_address": "青浦区崧泽大道333号",
+    "transport": {
+      "metro": "2号线徐泾东站 / 17号线诸光路站",
+      "driving": "车位紧张，建议停周边再接驳"
+    },
+    "dates": ["2026-07-11", "2026-07-12"],
+    "tencent_doc": "https://docs.qq.com/sheet/DY1RIZUtTYWRrcnd2",
+    "last_updated": "2026-07-07T22:34"
+  },
+  "tickets": {
+    "combo_ticket": {
+      "name": "纪念联票",
+      "use_date": "2026-07-12",
+      "includes": "7/11-7/13 三日活动资格",
+      "limited": true,
+      "gift": {
+        "name": "联票纪念双面防晒渔夫帽",
+        "bml_shops": [
+          {"name": "BML应援商店（BW展会）", "location": "5.1H馆 5A35", "hours": "7/10-12 9:00-17:00"},
+          {"name": "BML应援商店（演出现场）", "location": "1.2与2.2馆间", "hours": "7/11-12 14:00-18:00 & 20:30-21:30"},
+          {"name": "BML应援商店（2.1H馆）", "booth": "2A37", "hours": "BW活动时间段"},
+          {"name": "BML应援商店（虹馆EH）", "location": "虹馆EH", "hours": "BW活动时间段"}
+        ],
+        "method": "出示会员购联票取票码核销领取",
+        "limit": "每个取票码仅限核销一次",
+        "window": "7/11-7/13 BW活动时间段内",
+        "warning": "现场未领取视为放弃，活动后不予补发",
+        "bml_shop_opus": "https://www.bilibili.com/opus/1221797374028939288"
+      }
+    },
+    "merch_prepurchase": {
+      "name": "场贩线上提前购(BML-PLAY!2026)",
+      "sale_period": "2026-06-21 19:00 ~ 2026-07-08 12:00",
+      "status": "已截止",
+      "eligible": "仅限BML/BW联票购票用户",
+      "links": {
+        "combo": "https://b23.tv/IxmOYYO",
+        "bml": "https://b23.tv/f057NPA"
+      },
+      "pickup": {
+        "time": "7/11-7/12 每天 14:00-18:00",
+        "locations": [
+          {"name": "BML应援商店（演出现场）", "location": "1.2与2.2馆间", "hours": "14:00-18:00 & 20:30-21:30"},
+          {"name": "BML应援商店（BW展会）", "location": "5.1H馆 5A35", "hours": "7/10-12 9:00-17:00"}
+        ],
+        "method": "凭会员购订单二维码现场验证兑换",
+        "note": "此前记录为虹馆EH应援商店，现按官方最新情报更新"
+      }
+    }
+  },
+  "exhibitors": {
+    "blue_star_travel": {
+      "display_name": "蓝色星原：旅谣",
+      "opus_link": "https://www.bilibili.com/opus/1218458019787964438",
+      "booth_id": "4A30",
+      "area": "4.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "hours": "9:00-16:30",
+      "activities": [
+        "预约有礼",
+        "参加小游戏获取卡片",
+        "中心圆环打卡"
+      ],
+      "freebies": [
+        {"name": "预约礼", "rule": "现场预约领取"},
+        {"name": "小游戏卡片", "rule": "参加小游戏获取"},
+        {"name": "中心圆环明信片", "rule": "中心圆环打卡领取"}
+      ],
+      "images": [
+        {
+          "desc": "蓝色星原BW2026参展指南",
+          "url": "https://i1.hdslb.com/bfs/new_dyn/e43b05f88ae278e0a4b612d60863b9993546569016085336.jpg",
+          "local_path": "pic/exhibitors/blue_star_travel/booth_guide.jpg"
+        },
+        {
+          "desc": "蓝色星原参展指南（剪贴板截图）",
+          "url": "clipboard",
+          "local_path": "pic/exhibitors/blue_star_travel/clipboard_booth.jpg"
+        }
+      ]
+    },
+    "viltrox": {
+      "display_name": "唯卓仕",
+      "booth_id": "8A04",
+      "area": "8.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "免费体验&借用全线产品",
+        "伤心肉松小贝 & 呱呱大帝 惊喜降临"
+      ],
+      "freebies": [
+        {"name": "袋子", "rule": "关注小红书账号领取"},
+        {"name": "打卡镜", "rule": "关注小红书账号领取"}
+      ]
+    },
+    "moondrop": {
+      "display_name": "水月雨",
+      "booth_id": "5A30",
+      "area": "5.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "priority": "low",
+      "activities": [],
+      "freebies": [],
+      "note": "详细信息待补充；优先级低"
+    },
+    "azur_lane": {
+      "display_name": "碧蓝航线",
+      "opus_link": "https://www.bilibili.com/opus/1218148934598262787",
+      "booth_id": "4A42",
+      "area": "4.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "现场活动赢周边"
+      ],
+      "freebies": [
+        {"name": "JUUs超大斜挎包", "rule": "参与现场活动获得，数量有限"},
+        {"name": "JUUs超大徽章", "rule": "参与现场活动获得，数量有限"},
+        {"name": "面具", "rule": "拍照打卡领取无料"}
+      ],
+      "merchandise": [
+        {"name": "官方周边", "note": "现场贩售，种类丰富"}
+      ]
+    },
+    "mizhi_gongfang": {
+      "display_name": "蜜汁工坊",
+      "opus_link": "https://www.bilibili.com/opus/1215491472952918040",
+      "booth_id": "S10",
+      "area": "1.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "hours": "三天全天",
+      "images": [
+        {
+          "desc": "蜜汁工坊参展信息图",
+          "url": "https://i1.hdslb.com/bfs/new_dyn/5fd24a8978ffb3ec9bbb3fe9d4de24af80505.png@1052w_!web-dynamic.avif",
+          "local_path": "pic/exhibitors/mizhi_gongfang/booth_info.avif"
+        }
+      ]
+    },
+    "xuhuan": {
+      "display_name": "虚环",
+      "opus_link": "https://www.bilibili.com/opus/1221395929900253202",
+      "booth_id": "2A05",
+      "area": "2.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "首次线下试玩（BW限定试玩版本）",
+        "首批限定周边（互动有惊喜好礼）",
+        "首次线下直播（虚环选手面对面）"
+      ],
+      "freebies": [
+        {"name": "斜挎包", "rule": "预约+关注虚环游戏即可领取"}
+      ],
+      "images": [
+        {
+          "desc": "虚环训练基地开放日长图",
+          "url": "https://i1.hdslb.com/bfs/new_dyn/83b290ab1ba9bdc0fe96c9591887765e320070259.jpg@280w_560h_!header.avif",
+          "local_path": "pic/exhibitors/xuhuan/booth_header.avif"
+        }
+      ]
+    },
+    "bilibili_goods": {
+      "display_name": "bilibiliGoods",
+      "booth_id": "2A26",
+      "area": "2.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "打卡：和B谷鸟互动领取【蓝色宝箱】",
+        "满赠：单笔实付每满100元送【粉色宝箱】",
+        "满199元可换购【超夯马扎】便携凳"
+      ],
+      "freebies": [
+        {"name": "蓝色宝箱", "rule": "和B谷鸟互动打卡领取"},
+        {"name": "粉色宝箱", "rule": "单笔实付每满100元赠送"}
+      ],
+      "merchandise": [
+        {"name": "海量新品", "note": "吃谷人专区"},
+        {"name": "专属无料", "note": "现场售卖/派发"}
+      ]
+    },
+    "sega_goods": {
+      "display_name": "SEGAGOODS 世嘉",
+      "booth_id": "2A33",
+      "area": "2.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "崩坏：星穹铁道展示区"
+      ],
+      "freebies": [
+        {
+          "name": "崩坏：星穹铁道 透卡",
+          "rule": "关注@SEGAGOODS世嘉 → 带话题#SEGAGoodsBW2026 #SEGAgoods #崩坏星穹铁道 发布展示区照片 → 出示投稿页面给工作人员；数量有限先到先得"
+        }
+      ]
+    },
+    "gugugu": {
+      "display_name": "GuGuGuGu",
+      "booth_id": "2A38",
+      "area": "2.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "初音未来主题快闪联动",
+        "南京东路百联ZX创趣场线下快闪"
+      ],
+      "freebies": [
+        {
+          "name": "初音未来快闪限定精美海报",
+          "rule": "展会期间到GuGuGuGu展台参与打卡活动即可领取"
+        }
+      ]
+    },
+    "bw_director": {
+      "display_name": "BilibiliWorld 园长/2233",
+      "booth_id": "2A40",
+      "area": "2.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "2233娘全新周边阵容（吧唧/抱枕/立牌/毛绒公仔）",
+        "BW2026限定款发售",
+        "影院联动：主题打卡→限定周边+满赠明信片，可抽电影票/爆米花券"
+      ],
+      "merchandise": [
+        {"name": "折扇", "price": 35, "currency": "CNY", "note": "BW2026限定"}
+      ],
+      "freebies": [
+        {"name": "影院联动·限定周边", "rule": "影院联动主题打卡"},
+        {"name": "满赠明信片", "rule": "影院联动打卡满赠"}
+      ]
+    },
+    "msi": {
+      "display_name": "MSI微星科技",
+      "opus_link": "https://www.bilibili.com/opus/1218117153960493075",
+      "booth_id": "3A19",
+      "area": "3H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "打卡4个活动抽奖",
+        "卡拉比丘联动"
+      ],
+      "freebies": [
+        {"name": "贴纸", "rule": "关注领取"},
+        {"name": "海报", "rule": "合影领取"},
+        {"name": "抽卡", "rule": "卡拉比丘联动活动"}
+      ],
+      "events": [
+        {"date": "2026-07-11", "time": "13:30-15:00", "activity": "卡拉比丘联动（关注送贴纸/合影送海报/抽卡）"},
+        {"date": "2026-07-12", "time": "10:00-11:30", "activity": "卡拉比丘联动（关注送贴纸/合影送海报/抽卡）"}
+      ],
+      "images": [
+        {
+          "desc": "MSI微星BW2026展位详情",
+          "url": "https://i1.hdslb.com/bfs/new_dyn/189a6172617035ef084e2bd1d7bb1d68125086406.jpg@1052w_!web-dynamic.avif",
+          "local_path": "pic/exhibitors/msi/booth_info.avif"
+        }
+      ]
+    },
+    "sandisk": {
+      "display_name": "闪迪 Sandisk",
+      "ext_link": "https://weibo.com/7418824082/R7oSjbmUw",
+      "booth_id": "3A20",
+      "area": "3.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "六大展区打卡集章→扭蛋抽大奖（SSD等奖品）",
+        "限定周边领取",
+        "UP嘉宾轮番空降"
+      ],
+      "up_guests": [
+        {"name": "阿狸才不是受", "date": "2026-07-11", "time": "14:00-15:40", "want_photo": true},
+        {"name": "欣小萌", "date": "待确认", "time": "待确认"},
+        {"name": "TvirusLuke", "date": "待确认", "time": "待确认"}
+      ]
+    },
+    "wuthering_waves": {
+      "display_name": "鸣潮",
+      "opus_link": "https://www.bilibili.com/opus/1221164001614888967",
+      "booth_id": "3A32",
+      "area": "3H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "priority": "low",
+      "freebies": [
+        {"name": "杯垫", "rule": "拍图+关注游戏"}
+      ],
+      "images": [
+        {
+          "desc": "鸣潮BW2026参展情报图",
+          "url": "https://i1.hdslb.com/bfs/new_dyn/87acf92627281adc40805288fbab630f1955897084.jpg@1052w_!web-dynamic.avif",
+          "local_path": "pic/exhibitors/wuthering_waves/booth_info.avif"
+        }
+      ]
+    },
+    "honkai_sr": {
+      "display_name": "崩坏：星穹铁道",
+      "booth_id": "3A33",
+      "area": "3H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "freebies": [
+        {"name": "明信片", "rule": "打卡领取"}
+      ]
+    },
+    "death_stranding_2": {
+      "display_name": "死亡搁浅2",
+      "booth_id": "3A36",
+      "area": "3H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "新川洋司原画手稿+立体原型首次海外展出",
+        "死亡搁浅2×Dnsys联名外骨骼体验",
+        "超宽屏沉浸试玩"
+      ],
+      "freebies": [
+        {"name": "限定贴纸套装", "rule": "拍展台照片发社交媒体+#BW2026死亡搁浅2#+关注小岛工作室"},
+        {"name": "角色原画明信片（3款随机）", "rule": "完成传奇派送员认证"},
+        {"name": "小岛秀夫手印转印贴", "rule": "参与现场试玩"}
+      ],
+      "user_plan": "关注+添加心愿单",
+      "shop_note": "本展位不设周边销售；周边去GSC小岛工作室授权周边展位 2.1H馆 2A35"
+    },
+    "palworld": {
+      "display_name": "幻兽帕鲁",
+      "opus_link": "https://www.bilibili.com/opus/1220793111859429376",
+      "booth_id": "4A27",
+      "area": "4.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "帕鲁见面会",
+        "卡牌玩法首曝",
+        "1.0全新展台"
+      ],
+      "freebies": [
+        {"name": "袋子", "rule": "关注两个以上账号+拍图发动态参加抽奖"}
+      ],
+      "user_plan": "上午去",
+      "images": [
+        {
+          "desc": "幻兽帕鲁BW26展位长图",
+          "url": "https://i1.hdslb.com/bfs/new_dyn/84ebff44d90d09cfe4d70b4e9f17492d1204574558.jpg@1052w_!web-dynamic.avif",
+          "local_path": "pic/exhibitors/palworld/booth_info.avif"
+        }
+      ]
+    },
+    "gg_bond": {
+      "display_name": "猪猪侠 GGBOND",
+      "booth_id": "6A17",
+      "area": "6.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "hours": "9:15-16:30",
+      "freebies": [
+        {"name": "扇子+徽章", "rule": "关注猪猪侠 B站+抖音+小红书 + GGBOND.Q小红书"},
+        {"name": "小背包+零食", "rule": "拍图文发布"}
+      ],
+      "images": [
+        {
+          "desc": "猪猪侠BW逆应援海报",
+          "local_path": "pic/exhibitors/gg_bond/booth_info.jpg"
+        }
+      ]
+    },
+    "godox": {
+      "display_name": "Godox神牛",
+      "booth_id": "8A01",
+      "area": "8.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "priority": "low",
+      "freebies": [
+        {"name": "刮刮乐", "rule": "现场互动领取，奖品含ML40Bi/iM30Pro等"}
+      ],
+      "user_note": "时间宽裕再说"
+    },
+    "nanlite": {
+      "display_name": "Nanlite南光",
+      "booth_id": "8A08",
+      "area": "8.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "priority": "low",
+      "freebies": [
+        {"name": "晒图抽奖", "rule": "晒cos照片参与抽奖（cookie饼干灯/南光周边礼包）"}
+      ],
+      "user_plan": "晒图就行"
+    },
+    "sailing_supply": {
+      "display_name": "航海补给站",
+      "booth_id": "8A17",
+      "area": "8.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "freebies": [
+        {"name": "抽奖次数", "rule": "根据大航海身份领取"}
+      ]
+    },
+    "member_shop": {
+      "display_name": "B站会员购",
+      "booth_id": "6A01",
+      "area": "6.1H馆",
+      "days": ["7/10", "7/11", "7/12"],
+      "activities": [
+        "带着绝区零联名手柄领「绝世玩家」吧唧"
+      ],
+      "freebies": [
+        {"name": "绝世玩家吧唧", "rule": "带绝区零联名手柄领取"},
+        {"name": "袋子", "rule": "试送"},
+        {"name": "流麻或亚克力挂件（二选一）", "rule": "试送"}
+      ]
+    },
+    "gamesir": {
+      "display_name": "盖世小鸡 GameSir",
+      "booth_id": "",
+      "area": "",
+      "days": ["7/10", "7/11", "7/12"],
+      "freebies": [
+        {"name": "抽奖", "rule": "关注盖世小鸡即可参与抽奖"}
+      ]
+    }
+  },
+  "ups": {
+    "lengyuan_yousa": {
+      "display_name": "泠鸢yousa",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1221559097817563143"
+      ],
+      "booths": [
+        {
+          "name": "泠鸢环游启程站",
+          "booth_id": "2V2-07-08",
+          "area": "2.1H虚拟乐园",
+          "days": ["7/11", "7/12"],
+          "images": [
+            {
+              "desc": "2026泠鸢bw摊位游玩事项~（官方摊位）",
+              "url": "https://i1.hdslb.com/bfs/new_dyn/297ada0e3118ee7efd0c01667408c05e282994.png@1052w_!web-dynamic.avif",
+              "local_path": "pic/lengyuan_yousa/lengyuan_official_booth_info.avif"
+            }
+          ],
+          "merchandise": [
+            {"name": "搜查双面折叠扇", "price": 10, "currency": "CNY"},
+            {"name": "pp夹子", "price": 18, "currency": "CNY"},
+            {"name": "三变光栅", "price": 10, "currency": "CNY"}
+          ],
+          "freebies": [
+            {"name": "环游启程站无料", "rule": "现场任意消费可领取（细则到场确认）"}
+          ]
+        },
+        {
+          "name": "鸟蛋孵化基地（二创）",
+          "booth_id": "2V9-01",
+          "area": "2.1H虚拟乐园",
+          "days": ["7/10", "7/11", "7/12"],
+          "opus_link": "https://www.bilibili.com/opus/1221197126550159379",
+          "images": [
+            {
+              "desc": "鸟蛋孵化基地场贩信息图",
+              "url": "https://i1.hdslb.com/bfs/new_dyn/7b1c39f6aa2701f0c038b3476d9e9a9510082927.png@1052w_!web-dynamic.avif",
+              "local_path": "pic/lengyuan_yousa/niaodan_booth_merch.avif"
+            }
+          ],
+          "merchandise": [
+            {"name": "出浴色纸", "price": 10, "currency": "CNY"},
+            {"name": "3D鼠标垫", "price": 38, "currency": "CNY"},
+            {"name": "反转胶片", "price": 15, "currency": "CNY", "quantity": 2}
+          ],
+          "freebies": [
+            {"name": "鸟蛋孵化基地无料", "count": 2, "rule": "以动态原文/现场为准，建议到场确认"}
+          ]
+        },
+        {
+          "name": "鸢语山椒（二创）",
+          "booth_id": "2V9-02",
+          "area": "2.1H VUP同人区",
+          "days": ["7/10", "7/11", "7/12"],
+          "opus_link": "https://www.bilibili.com/opus/1221138118035374104",
+          "merchandise": [
+            {"name": "天文馆的鸢 色纸", "price": 10, "currency": "CNY", "quantity": 1}
+          ],
+          "freebies": [
+            {"name": "无料", "rule": "小活动有概率加入立牌；打卡即可"}
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "舞台演出",
+          "name": "泠鸢yousa舞台演出",
+          "date": "2026-07-11",
+          "time": "15:10-15:20",
+          "location": "8.1H UP主空间 UP主舞台",
+          "note": "演出约10分钟，建议提前占位"
+        },
+        {
+          "type": "远程连线",
+          "name": "泠鸢YOUSA本人现场远程连线",
+          "date": "2026-07-12",
+          "time": "13:30",
+          "location": "2.1H虚拟乐园 2V2-07-08 泠鸢摊位",
+          "rule": "购买任意周边即可排队参与，每人限时6分钟，参与人数有限，先到先得"
+        }
+      ]
+    },
+    "akie_qiuhui": {
+      "display_name": "Akie秋绘",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1221536197071863825",
+        "https://www.bilibili.com/opus/1218197766234177542"
+      ],
+      "images": [
+        {"desc": "LIVE入场指引", "url": "clipboard", "local_path": "pic/akie_qiuhui/01_entry_guide.jpg"},
+        {"desc": "全新周边", "url": "clipboard", "local_path": "pic/akie_qiuhui/02_new_merch.png"},
+        {"desc": "现场活动", "url": "clipboard", "local_path": "pic/akie_qiuhui/03_live_events.png"},
+        {"desc": "绘星摊位", "url": "clipboard", "local_path": "pic/akie_qiuhui/04_booths.png"}
+      ],
+      "live": {
+        "name": "『绘＋＋』Akie秋绘十周年纪念线下演唱会",
+        "date": "2026-07-11",
+        "time": "19:30",
+        "location": "上海·星在文化中心 梦想剧场",
+        "ticket_link": "https://b23.tv/JWLuTCg",
+        "ticket_tier": "SVIP",
+        "note": "不在BW内，7/11白天BW结束后前往",
+        "merch_plan": {
+          "decision": "BW 388套餐",
+          "live_buy": [],
+          "live_note": "纯观演，SVIP礼物照领",
+          "bw_buy": [
+            {"name": "BW 388套餐", "items": "秋秋套装+绘绘套装+帆布袋+金属徽章+送1次盲盒", "price": 388}
+          ],
+          "bw_freebie": {"name": "BW限定透卡", "rule": "满126赠送（388达标）"},
+          "bw_signing_qualify": "BW388套餐自带签售资格",
+          "total": 388
+        }
+      },
+      "booths": [
+        {
+          "name": "Akie秋绘的宇宙飞船",
+          "booth_id": "2v3-08、2v3-09",
+          "area": "2号馆 虚拟乐园",
+          "days": ["7/10", "7/11", "7/12"],
+          "activities": [
+            "十周年限定周边贩售",
+            "秋绘签名会",
+            "绘星一番赏"
+          ],
+          "merchandise": [
+            {"name": "十周年限定周边", "price": null, "currency": "CNY", "note": "详见P7；部分商品7/3 19:00开启线上预售，仅BW现场取货"},
+            {"name": "秋绘套餐", "price": null, "currency": "CNY", "note": "7/12计划购买，具体内容/价格待确认"}
+          ],
+          "freebies": []
+        },
+        {
+          "name": "绘梦之境",
+          "booth_id": "UP-08",
+          "area": "8号馆 UP主空间",
+          "days": ["7/10", "7/11", "7/12"],
+          "activities": [
+            "绘星制作周边贩售（超绝美丽花嫁绘）",
+            "你了解秋绘吗？做份卷子",
+            "超可爱无料派送"
+          ],
+          "merchandise": [],
+          "freebies": [
+            {"name": "超可爱无料", "rule": "派送，具体规则以现场为准"}
+          ]
+        },
+        {
+          "name": "秋绘家的灭火器",
+          "booth_id": "2v8-08",
+          "area": "2号馆 虚拟乐园",
+          "days": ["7/10", "7/11", "7/12"],
+          "activities": [
+            "无料领取&打卡敲章",
+            "绘星无料交换",
+            "拼骰子赢大奖"
+          ],
+          "merchandise": [],
+          "freebies": [
+            {"name": "灭火器无料", "rule": "无料领取&打卡敲章"},
+            {"name": "无料交换位", "rule": "绘星之间无料交换，可放展示柜"}
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "签名会",
+          "name": "秋绘签名会",
+          "date": "2026-07-12",
+          "time": "待确认",
+          "location": "2v3-08/2v3-09 Akie秋绘的宇宙飞船",
+          "rule": "详见P8",
+          "note": "7/12计划参加"
+        }
+      ]
+    },
+    "chai_zhidao": {
+      "display_name": "柴知道",
+      "opus_links": [
+        "https://t.bilibili.com/1222196745872605184"
+      ],
+      "booths": [],
+      "events": [
+        {
+          "type": "签售会",
+          "name": "柴知道签售会",
+          "date": "2026-07-12",
+          "time": "14:30",
+          "location": "UP主小舞台（具体馆号待确认）",
+          "total_capacity": 50,
+          "reservation": true,
+          "reservation_platform": "B站",
+          "reservation_time": "2026-07-08 17:10",
+          "note": "柴知道首次参加BW；总量仅50人，需抢预约"
+        }
+      ]
+    },
+    "henye_hua": {
+      "display_name": "河野华",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1218643240231632901"
+      ],
+      "booths": [
+        {
+          "name": "河野华应援摊位",
+          "booth_id": "待确认",
+          "area": "待确认",
+          "days": ["7/10", "7/11", "7/12"],
+          "hours": ["10:00-11:30", "14:00-15:00"],
+          "opus_link": "https://www.bilibili.com/opus/1218643240231632901",
+          "activities": [],
+          "merchandise": [],
+          "note": "全场无料",
+          "freebies": [
+            {
+              "name": "cos人生四格（关注礼）",
+              "rule": "需关注5个平台：B站、抖音、快手、微博、小红书"
+            },
+            {
+              "name": "粉丝礼品",
+              "rule": "需粉丝灯牌等级（用户未获取）"
+            }
+          ]
+        },
+        {
+          "name": "白银之城",
+          "booth_id": "3H-3A06",
+          "area": "3H馆",
+          "days": ["7/10", "7/11", "7/12"],
+          "opus_link": "https://www.bilibili.com/opus/1221055766323003413",
+          "activities": [
+            "试玩游戏（完成可获色纸）",
+            "拍照打卡"
+          ],
+          "merchandise": [],
+          "freebies": [
+            {"name": "色纸", "rule": "试玩游戏获得"}
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "嘉宾出席",
+          "name": "河野华 @ 白银之城展位",
+          "date": "2026-07-12",
+          "time": "下午（待确认）",
+          "location": "3H-3A06 白银之城",
+          "note": "河野华在白银之城展位出席；试玩/打卡也可7/11去"
+        }
+      ]
+    },
+    "yekaer": {
+      "display_name": "椰卡尔",
+      "opus_links": [],
+      "booths": [
+        {
+          "name": "椰卡尔の放课后",
+          "booth_id": "UP-03",
+          "area": "8.1馆 UP主应援摊位",
+          "days": [],
+          "merchandise": [],
+          "freebies": [],
+          "note": "详细信息待补充"
+        }
+      ],
+      "events": []
+    },
+    "cat_maid": {
+      "display_name": "小猫女仆降临",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1218998034610782214"
+      ],
+      "booths": [
+        {
+          "name": "小猫女仆降临",
+          "booth_id": "2v11-05~06",
+          "area": "2号馆 虚拟乐园",
+          "days": ["7/10", "7/11", "7/12"],
+          "hours": "三天全天",
+          "merchandise": [],
+          "freebies": [
+            {"name": "打卡无料", "rule": "现场打卡领取"}
+          ]
+        }
+      ],
+      "events": []
+    },
+    "xhorse3d": {
+      "display_name": "Xhorse3D",
+      "opus_links": [],
+      "booths": [
+        {
+          "name": "Xhorse3D",
+          "booth_id": "2A10",
+          "area": "2.1H馆",
+          "days": ["7/10", "7/11", "7/12"],
+          "merchandise": [],
+          "freebies": [],
+          "note": "桌面CNC UP主，可去逛逛看看"
+        }
+      ],
+      "events": []
+    },
+    "xingtong": {
+      "display_name": "星瞳_Official",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1221148539765129220"
+      ],
+      "booths": [
+        {
+          "name": "星瞳BW摊位",
+          "booth_id": "2B09",
+          "area": "2.1H馆 虚拟乐园",
+          "days": ["7/10", "7/11", "7/12"],
+          "merchandise": [
+            {"name": "亚克力盲盒", "price": 16, "currency": "CNY", "quantity": 1}
+          ],
+          "freebies": [
+            {"name": "应援无料三件套（手幅+扇子+纸袋）", "rule": "出示关注界面即可领取"}
+          ]
+        }
+      ],
+      "events": [],
+      "note": "也会在虚环展台随机出没；现场信号差建议提前存图"
+    },
+    "mu_xiaoling": {
+      "display_name": "穆小泠",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1213706720815087655"
+      ],
+      "booths": [
+        {
+          "name": "穆小泠的甜品阁",
+          "booth_id": "2V5-01",
+          "area": "2.1H馆",
+          "days": ["7/10", "7/11", "7/12"],
+          "merchandise": [
+            {"name": "BW限定礼袋", "note": "6件周边，限量100份"},
+            {"name": "小泠COS收藏本", "note": "送签售券，限量100份"}
+          ],
+          "freebies": [
+            {"name": "纪念卡+海报", "rule": "展会限定，详情见图"}
+          ],
+          "images": [
+            {
+              "desc": "穆小泠甜品阁详情图",
+              "url": "https://i1.hdslb.com/bfs/new_dyn/d4c5fc89a9be229cb2b7604035dfa52943272050.jpg@1052w_!web-dynamic.avif",
+              "local_path": "pic/ups/mu_xiaoling/booth_info.avif"
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "签售会",
+          "name": "穆小泠签售会",
+          "date": "2026-07-10",
+          "time": "14:30-16:30",
+          "location": "2.1H-2A03 海上世界官方摊位"
+        },
+        {
+          "type": "签售会",
+          "name": "穆小泠签售会",
+          "date": "2026-07-11",
+          "time": "14:00-16:00",
+          "location": "2.1H-2A03 海上世界官方摊位"
+        }
+      ]
+    },
+    "zao_liang": {
+      "display_name": "早凉",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1220346503982219264"
+      ],
+      "booths": [
+        {
+          "name": "早凉侦探事务所",
+          "booth_id": "2v5-13、2v5-14",
+          "area": "2.1H馆",
+          "days": ["7/10", "7/11", "7/12"],
+          "activities": [
+            "签名会",
+            "1V1互动",
+            "超豪华抽奖",
+            "kig早凉集邮"
+          ],
+          "merchandise": [
+            {"name": "BW限定礼盒", "note": "预售7/3-7/9便宜10块；可考虑购买"},
+            {"name": "限定周边", "note": "现场发售"}
+          ],
+          "freebies": [
+            {"name": "PVC透卡+神秘逛展礼包", "rule": "关注+粉丝牌都有"}
+          ],
+          "images": [
+            {
+              "desc": "早凉侦探事务所摊位情报图1-3",
+              "url": "https://i1.hdslb.com/bfs/new_dyn/cc4c6ff487db41ef219521ef3df6cd93518817.jpg@1052w_!web-dynamic.avif",
+              "local_path": "pic/ups/zao_liang/booth_flyer.avif"
+            }
+          ]
+        }
+      ],
+      "events": []
+    },
+    "zao_daoji": {
+      "display_name": "早稻叽",
+      "opus_links": [
+        "https://www.bilibili.com/opus/1219987363141255169"
+      ],
+      "booths": [
+        {
+          "name": "早稻叽个人摊",
+          "booth_id": "2v11-07、2v11-08",
+          "area": "2.1H馆",
+          "days": ["7/10", "7/11", "7/12"],
+          "merchandise": [
+            {"name": "色纸", "price": 20, "currency": "CNY", "quantity": 1}
+          ],
+          "freebies": [
+            {"name": "手帕纸+NFC音乐卡", "rule": "关注领取无料"},
+            {"name": "项链（舰长礼）", "rule": "现场展示，舰长可领（待定是否上）"}
+          ],
+          "images": [
+            {
+              "desc": "早稻叽BW贩售海报",
+              "url": "https://i1.hdslb.com/bfs/new_dyn/2024909eedff6894f11c16928fe2fb5a1950658.png@1052w_!web-dynamic.avif",
+              "local_path": "pic/ups/zao_daoji/booth_poster.avif"
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "舞台见面会+表演",
+          "name": "早稻叽BW舞台见面会+表演",
+          "date": "2026-07-12",
+          "time": "13:00-13:35",
+          "location": "8.1H馆 8A16 哔哩哔哩直播展区",
+          "note": "与泠鸢远程连线时间(13:30)有重叠，注意取舍"
+        }
+      ]
+    },
+    "zimin_team": {
+      "display_name": "籽岷团队",
+      "opus_links": [],
+      "booths": [
+        {
+          "name": "籽岷团队商店",
+          "booth_id": "8B11",
+          "area": "8.1H馆",
+          "days": ["7/10", "7/11", "7/12"],
+          "freebies": [
+            {"name": "扇子", "rule": "关注4个账号"}
+          ],
+          "activities": [
+            {"name": "暗号", "detail": "石粒不凡"}
+          ],
+          "signed_merch": [
+            {"name": "亲签帽子", "date": "2026-07-11", "limit": 45},
+            {"name": "亲签笔记本", "date": "2026-07-12", "limit": 45}
+          ]
+        }
+      ],
+      "events": []
+    },
+    "zou_lu_yao": {
+      "display_name": "走路摇",
+      "booths": [
+        {
+          "name": "走路摇应援旗舰店",
+          "booth_id": "UP-10",
+          "area": "8.1H馆 UP主应援摊位",
+          "note": "暂无详细消息，可去看看"
+        }
+      ],
+      "events": []
+    },
+    "nuozi_cat": {
+      "display_name": "诺子貓屋",
+      "booths": [
+        {
+          "name": "诺子貓屋",
+          "booth_id": "UP-11",
+          "area": "8.1H馆 UP主应援摊位",
+          "note": "暂无详细消息，可去看看"
+        }
+      ],
+      "events": []
+    }
+  },
+  "schedule": {
+    "2026-07-11": {
+      "label": "Day2",
+      "slots": [
+        {"time": "09:00-10:00", "activity": "抵达场馆、排队入场", "location": "NECC入口", "note": "身份证原件+会员购取票码"},
+        {"time": "10:00-13:00", "activity": "逛展+泠鸢相关摊位采购", "location": "2.1H虚拟乐园 2V2-07-08 & 2V9-01 & 2V9-02", "note": "扇子¥10/pp夹¥18/三变光栅¥10 + 出浴色纸¥10/3D鼠标垫¥38/反转胶片¥15×2 + 天文馆的鸢色纸¥10"},
+        {"time": "11:00-12:00", "activity": "BW大会员签到+京剧·葬送的芙莉莲", "location": "6A50 大会员起始之地", "note": "出示大会员身份领取 BW限定大会员纪念袋+集章卡（只领不集章）", "priority": "high"},
+        {"time": "14:00-18:00", "activity": "场贩提前购·现场兑换领取", "location": "5.1H 5A35 或 1.2与2.2馆间 BML应援商店", "note": "凭会员购订单二维码；也可12号领", "priority": "high"},
+        {"time": "14:00-18:00", "activity": "(可选)领取纪念双面防晒渔夫帽", "location": "2.1H馆2A37 或 虹馆EH", "note": "出示联票取票码核销；也可留到12号领"},
+        {"time": "15:10-15:20", "activity": "泠鸢yousa舞台演出", "location": "8.1H UP主空间 UP主舞台", "note": "演出约10分钟，建议提前占位", "priority": "high"},
+        {"time": "15:30-17:00", "activity": "继续逛展/打卡/周边", "location": "各展馆", "note": "备选：蓝色星原 4.1H 4A30/碧蓝航线 4.1H 4A42、唯卓仕 8.1H 8A04（关注小红书领袋子+打卡镜）"},
+        {"time": "17:00-18:00", "activity": "离开BW，前往星在文化中心", "location": "NECC→星在文化中心", "note": "预留交通时间，详情见opus/1221536197071863825"},
+        {"time": "19:30-22:00+", "activity": "Akie秋绘十周年纪念线下演唱会（SVIP）", "location": "上海·星在文化中心 梦想剧场", "note": "7/11重点活动；门票已售700+张", "priority": "high"}
+      ]
+    },
+    "2026-07-12": {
+      "label": "Day3·联票日",
+      "slots": [
+        {"time": "09:00-10:00", "activity": "抵达场馆、联票入场核验", "location": "NECC入口", "note": "身份证原件+联票取票码（截图备份）"},
+        {"time": "10:00-13:00", "activity": "逛展+秋绘+河野华+MSI卡拉比丘联动", "location": "2号馆/8号馆 + 3H馆3A19 MSI", "note": "秋绘套餐+无料；河野华应援无料(10:00-11:30)；MSI卡拉比丘联动10:00-11:30(关注送贴纸/合影送海报/抽卡)"},
+        {"time": "待确认", "activity": "秋绘签名会", "location": "2v3-08/2v3-09 Akie秋绘的宇宙飞船", "note": "7/12计划参加，具体时间详见P8", "priority": "high"},
+        {"time": "13:00-13:35", "activity": "早稻叽舞台见面会+表演", "location": "8.1H馆 8A16 哔哩哔哩直播展区", "note": "与泠鸢远程连线(13:30)时间有重叠，需取舍", "priority": "high"},
+        {"time": "13:30", "activity": "泠鸢YOUSA本人现场远程连线", "location": "2.1H虚拟乐园 2V2-07-08 泠鸢摊位", "note": "购买任意周边排队参与，每人6分钟，先到先得", "priority": "high"},
+        {"time": "14:00-18:00", "activity": "场贩提前购·现场兑换领取（最后一天）", "location": "5.1H 5A35 或 1.2与2.2馆间 BML应援商店", "note": "凭会员购订单二维码兑换；今天是最后一天！", "priority": "high"},
+        {"time": "14:00-18:00", "activity": "领取纪念双面防晒渔夫帽（重点！）", "location": "2.1H馆2A37 或 虹馆EH", "note": "出示联票取票码核销；现场未领=放弃，不补发！", "priority": "high"},
+        {"time": "15:00-17:00", "activity": "继续逛展/打卡/周边/舞台", "location": "各展馆", "note": "备选：蓝色星原：旅谣 4.1H 4A30（如7/11未去可今日补）"},
+        {"time": "14:30", "activity": "柴知道签售会", "location": "UP主小舞台", "note": "⚠️需B站预约！预约开放7/8 17:10，总量仅50人", "priority": "high"},
+        {"time": "下午（待确认）", "activity": "河野华 @ 白银之城展位", "location": "3H-3A06 白银之城", "note": "试玩游戏获色纸+拍照打卡；展位全天开放，试玩/打卡也可7/11去", "priority": "medium"},
+        {"time": "17:00+", "activity": "离场/晚间安排", "location": "", "note": "待补充"}
+      ]
+    }
+  }
+}
